@@ -442,9 +442,9 @@ checksum = "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53"
 
 [[package]]
 name = "matroska-demuxer"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4cbf36668475a45a46bf8710e927e7458b7c387e7c46ddb5457ae0c71cf5e817"
+checksum = "522194b06f9d60b4cd3fefc3fd9befec7a8871c40afd51a15a4d6d1ab64baab6"
 
 [[package]]
 name = "memchr"
